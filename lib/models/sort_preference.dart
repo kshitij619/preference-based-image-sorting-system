@@ -1,0 +1,1 @@
+enum SortPreference { likes, comments }
